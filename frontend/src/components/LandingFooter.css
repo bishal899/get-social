@@ -1,0 +1,99 @@
+.footer {
+    position: relative;
+    height: 90vh;
+    overflow: hidden;
+}
+
+.footer-background {
+    position: absolute;
+    bottom: -50px;
+    transform: skewY(-3deg);
+    background-color: var(--dark);
+    height: 90dvh;
+    width: 100%;
+    z-index: -1;
+}
+
+.footer-container {
+    width: 80%;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.footer-top {
+    padding: 85px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    gap: 36px;
+    width: 100%;
+}
+
+.company-details {
+    width: 100%;
+    max-width: 575px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.company-details img[alt="logo"] {
+    width: 50px;
+}
+
+.company-details h4 {
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: capitalize;
+    color: #ffffff;
+}
+
+.company-details p {
+    font-size: var(--font-size-paragraph);
+    font-weight: 400;
+    color: var(--muted-light);
+    line-height: 28px;
+}
+
+.footer-links-container {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 50px;
+}
+
+.footer-links-container ul {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.footer-links-container h5 {
+    font-size: 14px;
+    font-width: bold;
+    color: rgba(255, 255, 255, 0.6);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.footer-links-container ul a {
+    font-size: var(--font-size-paragraph);
+    font-weight: 400;
+    line-height: 28px;
+    text-decoration: none;
+    text-transform: capitalize;
+    color: var(--muted-light);
+}
+
+.footer-container .copyright {
+    margin: 45px 0;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}

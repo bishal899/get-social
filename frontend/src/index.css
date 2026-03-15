@@ -1,0 +1,44 @@
+:root {
+  --primary: #3B82F6;
+  --dark: #193766;
+  --muted: #697B98;
+
+  --primary-light: #C6DBFF;
+  --muted-light: rgba(255, 255, 255, 0.8);
+
+  --font-size-primary: 32px;
+  --font-size-medium: 24px;
+  --font-size-paragraph: 16px;
+
+  --border-radius: 6px;
+
+  --primary-shadow: 0 30px 60px 0 #3B82F640;
+  --shadow-dark: 0 30px 60px 0 #19376640;
+
+  --fadeup-animation: fadeUp 1s linear;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DM Sans", sans-serif;
+}
+
+body {
+  background-image: linear-gradient(to bottom, rgba(228, 239, 255, 1), rgba(228, 239, 255, 0.6), rgba(228, 239, 255, 0));
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

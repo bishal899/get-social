@@ -1,0 +1,159 @@
+.landing-page {
+    height: 100dvh;
+    position: relative;
+    scrollbar-width: none;
+    overflow-x: hidden;
+}
+
+.landing-page .blue-box {
+    height: 100%;
+    width: 700px;
+    background-image: linear-gradient(to bottom, rgba(112, 165, 252, 1), rgba(59, 130, 246, 1));
+    box-shadow: var(--primary-shadow);
+    transform: skewX(-26deg);
+    position: absolute;
+    top: 0;
+    right: -170px;
+    z-index: -1;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    /* max-width: 100%; */
+    width: 80%;
+    /* scroll-behavior: smooth; */
+    margin: auto;
+}
+
+.main {
+    flex: 1;
+    width: 100%;
+}
+
+/* .main > div {
+    animation: var(--fadeup-animation);
+} */
+
+#top {
+    height: 440px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 55px;
+    width: 100%;
+    margin-bottom: 106px;
+}
+
+.hero-description {
+    max-width: 50%;
+    width: 550px;
+    text-align: left;
+}
+
+.hero-description h1 {
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 74px;
+    margin-bottom: 20px;
+    color: var(--dark);
+}
+
+.hero-description p {
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--muted);
+    line-height: 36px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-description button {
+    padding: 1.2rem 1.8rem;
+    text-transform: capitalize;
+    border: none;
+    outline: none;
+    font-size: var(--font-size-paragraph);
+    font-weight: bold;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+}
+
+#heroBtn {
+    background-color: var(--primary);
+    color: #F4F7FF;
+}
+
+#showFeaturesBtn {
+    background-color: var(--primary-light);
+    color: var(--primary);
+}
+
+/* --- hero image section --- */
+.image-container {
+    min-height: 500px;
+    flex: 1;
+    position: relative;
+    animation: float 2s linear infinite;
+}
+
+img[alt="person1"] {
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-dark);
+    position: absolute;
+    bottom: 0;
+}
+
+img[alt="person2"] {
+    width: 150px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-dark);
+    position: absolute;
+    top: 50px;
+    right: 80px;
+}
+
+.group {
+    position: absolute;
+    right: 15px;
+    height: fit-content;
+    width: fit-content;
+    padding: 15px;
+    border: 2px dashed rgba(255, 255, 255, 0.2);
+    border-radius: var(--border-radius);
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: var(--primary-shadow);
+}
+
+.one {
+    top: 150px;
+    left: 160px;
+}
+
+.two {
+    top: 210px;
+    right: 140px;
+}
+
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+

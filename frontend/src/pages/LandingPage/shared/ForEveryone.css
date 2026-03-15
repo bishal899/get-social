@@ -1,0 +1,81 @@
+#forEveryone {
+    padding: 100px 0;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 87px;
+}
+
+#forEveryone .heading {
+    width: 100%;
+    max-width: 574px;
+    text-align: center;
+    font-size: var(--font-size-primary);
+    font-weight: 500;
+    color: var(--dark);
+    line-height: 44px;
+}
+
+#forEveryone .cards {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#forEveryone .cards>div {
+    padding: 50px;
+    border-radius: 10px;
+    transition: background-color 0.1s linear;
+}
+
+#forEveryone .logo {
+    display: inline-block;
+    padding: 10px;
+    background-color: var(--dark);
+    border-radius: var(--border-radius);
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-dark);
+    transition: background-color 0.1s linear;
+}
+
+#forEveryone .logo svg {
+    color: #ffffff;
+}
+
+#forEveryone h4 {
+    text-transform: capitalize;
+    font-size: var(--font-size-medium);
+    font-weight: bold;
+    color: var(--dark);
+    line-height: 44px;
+    margin-bottom: 10px;
+    transition: color 0.1s linear;
+}
+
+#forEveryone p {
+    font-size: var(--font-size-paragraph);
+    font-weight: 400;
+    line-height: 30px;
+    color: var(--muted);
+    transition: color 0.1s linear;
+}
+
+#forEveryone .cards>div:hover {
+    background-color: var(--dark);
+    box-shadow: var(--shadow-dark);
+}
+
+#forEveryone .cards>div:hover .logo {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+#forEveryone .cards>div:hover h4 {
+    color: #ffffff;
+}
+
+#forEveryone .cards>div:hover p {
+    color: var(--muted-light);
+}
